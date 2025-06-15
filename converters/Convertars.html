@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Many Converters</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #718093;
+        }
+        h6{
+            margin-bottom: 10px;
+            margin-left: 1rem;
+            font-weight: bold;
+            font-style: oblique;
+        }
+        .heading {
+            background: pink;
+            border-radius: 50%;
+            color: #999;
+            font-weight: 700;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+
+        .equal {
+            color: black;
+            font-weight: bold;
+            margin-left: 5.5rem;
+        }
+
+        input {
+            border: 1px solid white;
+            border-radius: 20px;
+            outline: none;
+            text-align: center;
+        }
+
+        ::placeholder {
+            font-size: 0.6rem;
+            padding-left: 5px;
+        }
+
+        button {
+            border: 1px solid black;
+            border-radius: 5px;
+            background: #000;
+            color: #fff;
+            margin-left: 4.5rem;
+            padding: 5px 8px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container m-5 heading ">
+        <div class="row ">
+            <div class="col-12 ">
+                <h1 class="text-center">UNIT CONVERTERS</h1>
+            </div>
+        </div>
+    </div>
+    <div class="container mb-5">
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="Kilometer">
+                    <h6>Kilometer to Meters</h6>
+                    <input type="number" name="number" id="KmInput" value="" placeholder="Please Enter Kilometer" />
+                    <h5 class="equal">=</h5>
+                    <input type="text" name="number" id="meter" value="" placeholder="meter" /><br><br>
+                    <button type="button" onclick="convertKm()">Convert</button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="Kilometer">
+                    <h6>Meters to Kilometer</h6>
+                    <input type="number" name="number" id="MInput" value="" placeholder="Please Enter Meter" />
+                    <h5 class="equal">=</h5>
+                    <input type="text" name="number" id="Km" value="" placeholder="Kilometer" /><br><br>
+                    <button type="button" onclick="convertMk()">Convert</button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="Kilometer">
+                    <h6>Kilometer to miles</h6>
+                    <input type="number" name="number" id="KmilesInput" value="" placeholder="Please Enter kilometer" />
+                    <h5 class="equal">=</h5>
+                    <input type="text" name="number" id="miles" value="" placeholder="miles" /><br><br>
+                    <button type="button" onclick="convertKmiles()">Convert</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="Kilometer">
+                    <h6>Feet to inches</h6>
+                    <input type="number" name="number" id="feet" value="" placeholder="Please Enter Feet" />
+                    <h5 class="equal">=</h5>
+                    <input type="text" name="number" id="inches" value="" placeholder="inches" /><br><br>
+                    <button type="button" onclick="convertFI()">Convert</button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="Kilometer">
+                    <h6>Inches to Feet</h6>
+                    <input type="number" name="number" id="Inches" value="" placeholder="Please Enter Inches" />
+                    <h5 class="equal">=</h5>
+                    <input type="text" name="number" id="Feet" value="" placeholder="Feet" /><br><br>
+                    <button type="button" onclick="convertIF()">Convert</button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="Kilometer">
+                    <h6>Centimetre to millimetre</h6>
+                    <input type="number" name="number" id="Centimetre" value="" placeholder="Please Enter Centimetre" />
+                    <h5 class="equal">=</h5>
+                    <input type="text" name="number" id="millimetre" value="" placeholder="millimetre" /><br><br>
+                    <button type="button" onclick="convertCM()">Convert</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="css/script.js"></script>
+</body>
+
+</html>

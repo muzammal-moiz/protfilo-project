@@ -1,0 +1,1027 @@
+@media screen and (max-width:768px) {
+    body {
+        width: 100vw;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+    .header img {
+        width: 150px;
+    }
+
+    .header {
+        padding: 8px 40px 0px 0px;
+    }
+
+    .split-column {
+        margin-bottom: 0px;
+    }
+
+    .btnn {
+        display: none;
+    }
+
+    .top_head h1 {
+        font-size: 35px;
+    }
+
+    .top_head p {
+        font-size: 20px;
+        padding: 0 10px;
+        font-weight: 350;
+        line-height: 28px;
+    }
+
+    .pre a {
+        display: inline-block;
+    }
+
+    .top_head .Video a {
+        font-size: 20px;
+    }
+
+    .top_head .Video a img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .head-img img {
+        width: 290px;
+        height: 320px;
+        position: absolute;
+        left: 30%;
+        top: 25px;
+    }
+
+    .apple-watch-intro p {
+        padding: 0px 5%;
+        font-size: 18px;
+        font-weight: 350;
+        line-height: 26px;
+    }
+
+    .feature_note .indicator .top-left {
+        position: absolute;
+        top: 209px;
+        left: 200px;
+        font-size: 23px;
+    }
+
+    .navs li {
+        margin-left: 19px;
+    }
+
+    .nav-specs-list {
+        margin-left: 14px;
+    }
+
+    .feature_note .indicator .top-right {
+        position: absolute;
+        top: 135px;
+        left: 465px;
+        font-size: 23px;
+    }
+
+    .feature_note .indicator .left-bottom {
+        position: absolute;
+        top: 370px;
+        left: 216px;
+        font-size: 23px;
+    }
+
+    .feature_note .indicator .right-bottom {
+        position: absolute;
+        top: 290px;
+        left: 395px;
+        font-size: 23px;
+    }
+
+    .how-it-work-note p {
+        padding: 0px 4%;
+        font-size: 18px
+    }
+
+    .how-it-work-divecs h3 {
+        font-size: 23px;
+        font-weight: 600;
+    }
+
+    .how-it-work-note p {
+        padding: 0px 0%;
+        font-size: 14px;
+    }
+
+    .section-desktop-Greater {
+        position: absolute;
+        top: 20px;
+        left: 194px;
+        font-weight: lighter;
+    }
+
+    .section-toggles-Greater {
+        position: absolute;
+        top: 20px;
+        left: 198px;
+        font-weight: lighter;
+    }
+
+    .section-benefts p {
+        font-size: 17px;
+        padding: 0px 0%;
+    }
+
+    .BENEFITS h3 {
+        font-size: 20px;
+        font-weight: 700
+    }
+
+    .BENEFITS .benefit p {
+        font-size: 14px;
+        margin-top: 0px;
+    }
+
+    .benefit {
+        margin-right: -4.5rem;
+        margin-left: 1rem;
+    }
+
+    .benefit-inner-text {
+        padding-left: 10px;
+    }
+
+    .contents-img-top img {
+        display: none;
+    }
+    .contents-img-right img{
+        display: block;
+  }
+
+    .section-header-collection p {
+        padding: 0px 6%;
+        font-size: 19px;
+    }
+
+    .Collection .feature_img img {
+        width: 283px;
+        height: 287px;
+        margin-left: 19px;
+    }
+
+    .the-watch .section-header p {
+        font-size: 19px;
+        padding-left: 19px
+    }
+
+    .nav {
+        margin-left: -2px;
+        margin-bottom: 40px;
+    }
+
+    .row {
+        margin-left: -10px;
+    }
+
+    .texts {
+        padding: 0px 0 0px 28px
+    }
+
+    .texts-inner h2 {
+        font-size: 25px;
+        margin-left: -12px;
+    }
+
+    .texts-inner p {
+        line-height: 24px;
+        font-size: 14px;
+    }
+
+    .review-heading .headind-para p {
+        padding: 0px 3%;
+        font-size: 20px;
+    }
+
+    .split-columns .image img {
+        height: 100%;
+    }
+
+    .review-col p {
+        font-size: 15px;
+    }
+
+    .featured-col-img {
+        margin-bottom: 95px;
+    }
+
+    .featured-col h3 {
+        font-weight: 600;
+    }
+
+    .rew-par {
+        left: 21rem;
+    }
+
+    .faqs-section-header p {
+        padding: 0px 5%;
+        font-size: 20px
+    }
+
+    .faq-col h4 {
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .faq-col p {
+        font-size: 14px;
+        padding-top: 0px;
+        line-height: 1.5rem;
+    }
+
+    .tech-specs-col-header p {
+        padding: 0px 2%;
+        font-size: 19px;
+    }
+
+    .tech-specs-row h4 {
+        font-size: 20px;
+        font-weight: 600;
+        margin-left: 15px;
+    }
+
+    .tech-specs-row .tech-specs {
+        padding: 3px 0px;
+        margin-left: 0px;
+        padding-bottom: 42px;
+    }
+
+    .tech-specs-row ul li {
+        font-weight: 100;
+    }
+
+    .section-header p {
+        padding: 0px 5%
+    }
+
+    .team-member-imge img {
+        padding: 37px;
+    }
+
+    .mobile-app-col-img img {
+        padding-top: 80px;
+    }
+
+    .mobile-app-col-text {
+        margin-top: -14px;
+    }
+
+    .mobile-app-col-text h2 {
+        font-size: 30px;
+    }
+
+    .mobile-app-col-text p {
+        line-height: 1.5rem;
+        font-size: 14px;
+    }
+
+    .downloads-btns a {
+        padding: 0px 0px;
+    }
+
+    .row {
+        margin-left: 0px;
+        margin-bottom: 20px;
+    }
+
+    .downloads-btns img {
+        width: 9rem;
+        height: 3rem;
+    }
+
+    .dload-img {
+        margin-left: 20px;
+    }
+
+    .NEWSLETTER-col-header p {
+        padding: 0px;
+    }
+
+    .par-bar {
+        position: absolute;
+        top: 15rem;
+        left: 43%;
+    }
+
+    .input-group-col {
+        padding: 10px 0%;
+    }
+
+    .input-group-addon button {
+        padding: 5px 30px;
+    }
+
+    .nav {
+        margin-left: -15px;
+        margin-bottom: 0px;
+    }
+
+    .contact-form .form-group {
+        padding-right: 18px !important;
+        padding-left: 0px !important;
+    }
+
+    .row {
+        padding-right: 18px;
+    }
+
+    .social-links-col {
+        padding: 20px 0px;
+        margin-left: 10rem;
+    }
+
+    .menu-rights-col {
+        padding-top: 30px;
+        padding-bottom: 15px;
+        margin-left: 10%;
+    }
+    .contact-form {
+        padding: 0px 40px 34px;
+        margin-top: -400px
+    }
+}
+
+@media screen and (max-width:667px) {
+    body {
+        width: 100vw;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+    .headers img {
+        width: 150px;
+    }
+
+    .navbar-toggler-btn {
+        border: none;
+    }
+
+    .top_head h1 {
+        font-size: 30px;
+        padding-top: 7rem;
+    }
+
+    .MANU-BAR {
+        height: 215vh;
+    }
+
+    .color-fixed {
+        display: none;
+    }
+
+    .top_head p {
+        font-size: 13px;
+        padding: 0px;
+    }
+
+    .Video a {
+        font-size: 16px;
+        padding: 0px 60px;
+        font-weight: 500;
+    }
+
+    .Video a img {
+        width: 25px;
+        height: 25px
+    }
+
+    .pre a {
+        padding: 14px 70px !important;
+        font-size: 15px !important;
+    }
+
+    .head-img img {
+        position: absolute;
+        left: 22%;
+        top: 25px;
+    }
+
+    .apple-watch-intro p {
+        padding: 0px 0%;
+        font-size: 14px;
+    }
+
+    .par-bar {
+        position: absolute;
+        top: 11rem;
+        left: 40%;
+    }
+
+    .apple-watch-note img {
+        width: 191px;
+        height: 292px;
+        margin-top: 25px
+    }
+
+    .apple-watch-intro h2 {
+        font-size: 35px;
+    }
+
+    .feature_note .indicator .top-left {
+        position: absolute;
+        top: 104px;
+        left: 149px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .top-left {
+        width: 30px;
+        height: 30px;
+    }
+
+    .feature_note .indicator .top-right {
+        position: absolute;
+        top: 55px;
+        left: 316px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .top-right {
+        width: 30px;
+        height: 30px;
+    }
+
+    .feature_note .indicator .left-bottom {
+        position: absolute;
+        top: 230px;
+        left: 158px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .left-bottom {
+        width: 30px;
+        height: 30px;
+    }
+
+    .feature_note .indicator .right-bottom {
+        position: absolute;
+        top: 172px;
+        left: 270px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .right-bottom {
+        width: 30px;
+        height: 30px;
+    }
+
+    .how-it-work-note h2 {
+        font-size: 35px;
+    }
+
+    .how-it-work-note p {
+        font-size: 13px;
+    }
+
+    .how-it-work-note p {
+        font-size: 12px;
+        line-height: 1.8rem;
+    }
+
+    .section-benefts h2 {
+        margin: 5px;
+    }
+
+    .faqs-section-header h2,
+    .tech-specs-col-header h2,
+    .team-section-header h2,
+    .timeline-header h2,
+    .NEWSLETTER-col-header h2,
+    .section-benefts-col h2 {
+        font-size: 35px;
+    }
+
+    .section-benefts p {
+        font-size: 13px;
+        line-height: 1.9rem;
+        padding: 0px 0%;
+    }
+
+    .BENEFITS .benefit p {
+        font-size: 13px;
+        margin-top: 0px;
+    }
+
+    .benefit-inner-text {
+        padding-left: 10px;
+        margin-bottom: -37px;
+    }
+
+    .contents-img-top img {
+        display: block;
+        position: relative;
+        left: 158px;
+    }
+
+    .fadeInUp h3 {
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .section-header-collection h1 {
+        font-size: 35px;
+        padding-bottom: 0px;
+    }
+
+    .section-header-collection p {
+        padding: 0px 6%;
+        font-size: 15px;
+        line-height: 33px;
+        margin-bottom: 4rem;
+    }
+
+    .Collection .feature_img img {
+        margin-left: 89px;
+        width: 256px;
+        height: 273px;
+    }
+
+    .Collection .tital {
+        padding-top: 8px;
+        padding-right: 120px;
+    }
+
+    .Collection .price {
+        padding-right: 126px;
+    }
+
+    .Collection .category {
+        padding-right: 130px;
+        font-size: 13px;
+    }
+
+    .Collection .feature_img img {
+        margin-left: -54px;
+    }
+
+    .choose {
+        padding-right: 130px;
+    }
+
+    .the-watch-features {
+        padding: 0px;
+        margin-top: 0px;
+    }
+
+    .our-bar {
+        position: absolute;
+        top: 13rem;
+        left: 45%;
+        width: 70px
+    }
+
+    .the-watch .section-header h2 {
+        font-size: 35px;
+    }
+
+    .the-watch .section-header p {
+        padding-left: 11px;
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .the-watch-features .nav li {
+        font-size: 17px;
+    }
+
+    .the-watch img {
+        width: 250px;
+        height: 500px;
+        margin-top: 60px;
+    }
+
+    .text1 {
+        display: none;
+    }
+
+    .text2 {
+        display: block;
+    }
+
+    .texts {
+        padding: 0px;
+    }
+
+    .text-right h2 {
+        margin-left: -203px;
+    }
+
+    .text-left h2 {
+        margin-left: 1px;
+    }
+
+    .review-heading .headind-para h2 {
+        font-size: 35px;
+    }
+
+    .review-heading .headind-para p {
+        padding: 0px 5%;
+        font-size: 15px;
+        line-height: 30px;
+    }
+
+    .par-bar {
+        position: absolute;
+        top: 10rem;
+        left: 42%;
+        width: 70px;
+    }
+
+    .review-col p {
+        font-size: 14px;
+    }
+
+    .review-img img {
+        width: 31%;
+        margin-bottom: 40px;
+    }
+
+    .featured-col-img {
+        margin-bottom: 15px;
+    }
+
+    .featured-col-img img {
+        width: 50%;
+        height: 50px;
+        margin-left: 145px;
+    }
+
+    .faqs-section-header p {
+        padding: 0px 0%;
+        font-size: 15px;
+        line-height: 1.8rem;
+        margin-left: 89px;
+    }
+
+    .rew-par {
+        position: absolute;
+        top: 13rem;
+        left: 50%;
+        width: 70px;
+    }
+
+    .faq-col h4 {
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    .faq-col p {
+        font-size: 12px;
+        padding-bottom: 17px;
+        line-height: 23px;
+    }
+
+    .featured-col h3 {
+        font-size: 26px;
+        margin-left: 97px;
+        margin-top: 0px;
+    }
+
+    .faqs-section-header {
+        font-size: 35px;
+        margin-left: 85px;
+    }
+
+    .faq-col p {
+        font-size: 12px;
+        padding-bottom: 15px;
+        margin-left: 40px;
+    }
+
+    .section-header p {
+        margin-left: 78px;
+    }
+
+    .tech-specs-row h4 {
+        font-weight: 500;
+        margin-left: 4px;
+        font-size: 12.5px;
+    }
+
+    .tech-specs-row ul {
+        font-size: 14px;
+        line-height: normal;
+    }
+
+    .mobile-app-col-text {
+        margin-top: -652px;
+    }
+
+    .mobile-app-col-text h2 {
+        font-size: 28px;
+        padding-top: 8rem;
+        padding-left: 117px;
+    }
+
+    .mobile-app-col-text p {
+        padding-left: 84px;
+        line-height: 1.4rem;
+        font-size: 12px;
+    }
+
+    .social-links ul a {
+        padding-top: 5px;
+        width: 42px;
+        height: 45px;
+        font-size: 24px;
+        margin: 8px;
+    }
+
+    .navs li {
+        margin-left: 13px;
+    }
+
+    .navs {
+        font-size: 23px;
+        letter-spacing: 0px;
+    }
+
+    .menu-rights-col {
+        padding-top: 16px;
+        padding-bottom: 13px;
+    }
+
+    /* .row {
+        margin-bottom: 13px;
+    } */
+
+    .social-links-col {
+        padding: 7px 0px;
+    }
+
+    .menu-rights p {
+        margin-left: 105px;
+    }
+
+    .rew-par {
+        position: absolute;
+        top: 13rem;
+        left: 44%;
+        width: 70px;
+    }
+
+    .review-img1 img {
+        width: 40px;
+        height: 40px;
+        margin-right: 83px;
+    }
+
+    .review-col p {
+        font-size: 14px;
+        margin-right: 60px;
+        line-height: 1.9rem;
+    }
+
+    .review-img img {
+        width: 31%;
+        margin-bottom: 40px;
+        margin-right: 80px;
+    }
+
+
+}
+
+@media screen and (max-width:390px) {
+    body {
+        width: 100vw;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+    .head-img img {
+        position: absolute;
+        left: 9%;
+        top: 32px;
+    }
+
+    .MANU-BAR {
+        height: 106vh;
+    }
+
+    .feature_note .indicator .top-right {
+        position: absolute;
+        top: 55px;
+        left: 231px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .top-left {
+        position: absolute;
+        top: 104px;
+        left: 69px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .left-bottom {
+        position: absolute;
+        top: 230px;
+        left: 76px;
+        font-size: 20px;
+    }
+
+    .feature_note .indicator .right-bottom {
+        position: absolute;
+        top: 172px;
+        left: 186px;
+        font-size: 20px;
+    }
+
+    .section-desktop-Greater {
+        display: none;
+    }
+
+    .how-it-work-note p {
+        margin-bottom: 3rem;
+    }
+
+    .section-toggles-Greater {
+        display: none;
+    }
+
+    .contents-img-top img {
+        display: block;
+        position: relative;
+        left: 30px;
+    }
+    .contents-img-right{
+          display: none;
+    }
+
+    .section-header-collection h1 {
+        margin-left: 15px;
+        font-size: 32px;
+        padding-bottom: 0px;
+    }
+
+    .section-header-collection p {
+        margin-left: 15px;
+        padding: 0px 0%;
+        font-size: 16px;
+        line-height: 33px;
+        margin-bottom: 4rem;
+    }
+
+    .our-bar {
+        position: absolute;
+        top: 17rem;
+        left: 42%;
+        width: 70px;
+    }
+
+    .Collection .feature_img img {
+        margin-left: -10px;
+    }
+
+    .detail {
+        margin-left: 60px;
+    }
+
+    .section-header p {
+        margin-left: -5px;
+    }
+
+    .the-watch .section-header h2 {
+        margin-left: 0px;
+    }
+
+    .featured-col h3 {
+        font-size: 26px;
+        margin-left: -9px;
+        margin-top: 0px;
+    }
+
+    .featured-col-img img {
+        width: 70%;
+        height: 55px;
+        margin-left: 20px;
+    }
+
+    .faqs-section-header h2 {
+        margin-right: 88px;
+    }
+
+    .faqs-section-header p {
+        padding: 0px 0%;
+        font-size: 15px;
+        line-height: 1.8rem;
+        margin-left: -82px;
+    }
+
+    .faq-col p {
+        font-size: 15px;
+        padding-bottom: 15px;
+        margin-left: 0px;
+    }
+
+    .rew-par {
+        position: absolute;
+        top: 15rem;
+        left: 20%;
+        width: 70px;
+    }
+
+    .section-header p {
+        margin-left: 0px;
+        padding: 0px;
+        font-size: 13px;
+        line-height: 1.8rem;
+    }
+
+    .faqs-par {
+        position: absolute;
+        top: 15rem;
+        left: 38%;
+        width: 70px;
+    }
+
+    .tech-specs-row h4 {
+        font-weight: bold;
+        margin-left: -2px;
+        font-size: 20.5px;
+    }
+
+    .texts h4 {
+        font-size: 20px;
+        color: black;
+        margin: 0 0 10px;
+        font-weight: 700;
+    }
+
+    #phpcontactform {
+        padding: 0 85px;
+    }
+
+    .contact-form {
+        padding: 0px 40px 34px;
+        margin-top: 0px;
+        width: 550px;
+        height: 465px;
+    }
+
+    .contact-box {
+        width: 550px;
+        height: 464px;
+    }
+
+    .contact-box h2 {
+        padding-top: 60px;
+    }
+
+    .social-links-col {
+        padding: 20px 0px;
+        margin-left: 30px;
+    }
+
+    .social-links ul a {
+        padding-top: 5px;
+        width: 42px;
+        height: 45px;
+        font-size: 24px;
+        margin: 5px;
+    }
+
+    .menu-rights-col {
+        margin-left: 18px;
+    }
+
+    .menu-rights p {
+        margin-left: 2px;
+    }
+
+    .mobile-app {
+        padding-right: 0px;
+    }
+
+    .mobile-app-col-img img {
+        padding-top: 270px;
+        margin-top: 75px;
+        margin-left: 0px;
+    }
+
+    .mobile-app-col-text h2 {
+        font-size: 27px;
+        padding-top: 0px;
+        padding-left: 14px;
+    }
+
+    .mobile-app-col-text p {
+        padding-left: 13px;
+        line-height: 1.4rem;
+        font-size: 15px;
+    }
+
+    .downloads-btns img {
+        width: 10rem;
+        height: 3rem;
+    }
+
+    .downloads-btns a {
+        padding: 0px 0px;
+        margin-bottom: 15px;
+        margin-left: 80px;
+    }
+}

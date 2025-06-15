@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="box">
+            <span id="pass_box">Testing</span>
+            <div class="row">
+                <div class="left">
+                    Password length
+                </div>
+                <div class="right">
+                    <input type="number" name="" id="total_char" max="10" min="2" value="">
+                </div>
+            </div>
+            <div class="row">
+                <label for="Upper_case">
+                    <div class="left">
+                        contain uppercase
+                    </div>
+                    <div class="right">
+                        <input type="checkbox" name="" id="Upper_case" checked>
+                    </div>
+                </label>
+            </div>
+            <div class="row">
+                <label for="lower_case">
+                    <div class="left">
+                        contain lowercase
+                    </div>
+                    <div class="right">
+                        <input type="checkbox" name="" id="lower_case">
+                    </div>
+                </label>
+            </div>
+            <div class="row">
+                <label for="Number">
+                    <div class="left">
+                        contain Number
+                    </div>
+                    <div class="right">
+                        <input type="checkbox" name="" id="Number" >
+                    </div>
+                </label>
+            </div>
+            <div class="row">
+                <label for="symbols">
+                    <div class="left">
+                        contain symbols
+                    </div>
+                    <div class="right">
+                        <input type="checkbox" name="" id="symbols">
+                    </div>
+                </label>
+            </div>
+            <div class="row">
+                <button id="btn">
+                    Geberate
+                </button>
+
+            </div>
+        </div>
+    </div>
+    <script src="js/Script.js"></script>
+</body>
+
+</html>
